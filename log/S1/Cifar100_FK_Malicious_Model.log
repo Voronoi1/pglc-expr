@@ -1,0 +1,210 @@
+[2025-10-21 21:36:55,149][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 0--------------
+[2025-10-21 21:36:55,153][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 1.699774
+[2025-10-21 21:36:55,153][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -17.249444
+[2025-10-21 21:36:55,153][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.561830
+[2025-10-21 21:36:55,153][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.792283, Model Loss on Main Task: 0.733069
+[2025-10-21 21:36:55,153][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 18.531999
+[2025-10-21 21:36:55,153][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 58s
+[2025-10-21 21:40:53,331][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 1--------------
+[2025-10-21 21:40:53,332][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.409072
+[2025-10-21 21:40:53,332][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -26.284095
+[2025-10-21 21:40:53,332][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.892030
+[2025-10-21 21:40:53,332][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.917475, Model Loss on Main Task: 0.317562
+[2025-10-21 21:40:53,332][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 26.897361
+[2025-10-21 21:40:53,332][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 58s
+[2025-10-21 21:44:51,354][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 2--------------
+[2025-10-21 21:44:51,354][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.108387
+[2025-10-21 21:44:51,354][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -34.510966
+[2025-10-21 21:44:51,354][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.977140
+[2025-10-21 21:44:51,355][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.953838, Model Loss on Main Task: 0.194042
+[2025-10-21 21:44:51,355][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 32.452706
+[2025-10-21 21:44:51,355][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 58s
+[2025-10-21 21:48:48,811][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 3--------------
+[2025-10-21 21:48:48,811][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.026970
+[2025-10-21 21:48:48,811][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -42.310144
+[2025-10-21 21:48:48,811][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.997160
+[2025-10-21 21:48:48,811][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.959939, Model Loss on Main Task: 0.167971
+[2025-10-21 21:48:48,811][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 41.203959
+[2025-10-21 21:48:48,811][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 57s
+[2025-10-21 21:52:46,782][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 4--------------
+[2025-10-21 21:52:46,782][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.009431
+[2025-10-21 21:52:46,782][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -49.802896
+[2025-10-21 21:52:46,782][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999570
+[2025-10-21 21:52:46,782][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.960283, Model Loss on Main Task: 0.166438
+[2025-10-21 21:52:46,782][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 47.524695
+[2025-10-21 21:52:46,782][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 58s
+[2025-10-21 21:56:44,715][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 5--------------
+[2025-10-21 21:56:44,715][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.005224
+[2025-10-21 21:56:44,715][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -57.124630
+[2025-10-21 21:56:44,715][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999880
+[2025-10-21 21:56:44,716][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.961091, Model Loss on Main Task: 0.165980
+[2025-10-21 21:56:44,716][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 54.446904
+[2025-10-21 21:56:44,716][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 58s
+[2025-10-21 22:00:42,560][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 6--------------
+[2025-10-21 22:00:42,560][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.003911
+[2025-10-21 22:00:42,560][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -64.399024
+[2025-10-21 22:00:42,560][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999880
+[2025-10-21 22:00:42,560][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.960889, Model Loss on Main Task: 0.169154
+[2025-10-21 22:00:42,561][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 61.123316
+[2025-10-21 22:00:42,561][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 58s
+[2025-10-21 22:04:40,097][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 7--------------
+[2025-10-21 22:04:40,097][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.002977
+[2025-10-21 22:04:40,097][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -71.656889
+[2025-10-21 22:04:40,097][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999870
+[2025-10-21 22:04:40,097][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.961232, Model Loss on Main Task: 0.169830
+[2025-10-21 22:04:40,098][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 68.396460
+[2025-10-21 22:04:40,098][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 58s
+[2025-10-21 22:08:37,855][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 8--------------
+[2025-10-21 22:08:37,855][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.002530
+[2025-10-21 22:08:37,855][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -78.954098
+[2025-10-21 22:08:37,855][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999870
+[2025-10-21 22:08:37,855][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.961232, Model Loss on Main Task: 0.171058
+[2025-10-21 22:08:37,855][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 74.253885
+[2025-10-21 22:08:37,855][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 58s
+[2025-10-21 22:12:35,141][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 9--------------
+[2025-10-21 22:12:35,141][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.002062
+[2025-10-21 22:12:35,141][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -86.296931
+[2025-10-21 22:12:35,141][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999880
+[2025-10-21 22:12:35,141][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.961192, Model Loss on Main Task: 0.172602
+[2025-10-21 22:12:35,141][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 82.069223
+[2025-10-21 22:12:35,142][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 57s
+[2025-10-21 22:16:33,127][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 10--------------
+[2025-10-21 22:16:33,127][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.002074
+[2025-10-21 22:16:33,127][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -93.679685
+[2025-10-21 22:16:33,128][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999850
+[2025-10-21 22:16:33,128][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.961192, Model Loss on Main Task: 0.173524
+[2025-10-21 22:16:33,128][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 89.374628
+[2025-10-21 22:16:33,128][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 58s
+[2025-10-21 22:20:30,860][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 11--------------
+[2025-10-21 22:20:30,860][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.001592
+[2025-10-21 22:20:30,860][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -101.139194
+[2025-10-21 22:20:30,860][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999920
+[2025-10-21 22:20:30,860][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.961455, Model Loss on Main Task: 0.174303
+[2025-10-21 22:20:30,860][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 96.488191
+[2025-10-21 22:20:30,860][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 58s
+[2025-10-21 22:24:28,724][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 12--------------
+[2025-10-21 22:24:28,725][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.001487
+[2025-10-21 22:24:28,725][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -108.683691
+[2025-10-21 22:24:28,725][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999880
+[2025-10-21 22:24:28,725][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.961333, Model Loss on Main Task: 0.176173
+[2025-10-21 22:24:28,725][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 103.597767
+[2025-10-21 22:24:28,725][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 58s
+[2025-10-21 22:28:27,016][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 13--------------
+[2025-10-21 22:28:27,016][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.001312
+[2025-10-21 22:28:27,016][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -116.298775
+[2025-10-21 22:28:27,016][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999920
+[2025-10-21 22:28:27,017][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.961172, Model Loss on Main Task: 0.176859
+[2025-10-21 22:28:27,017][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 111.759730
+[2025-10-21 22:28:27,017][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 58s
+[2025-10-21 22:32:25,482][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 14--------------
+[2025-10-21 22:32:25,482][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.001254
+[2025-10-21 22:32:25,482][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -124.026425
+[2025-10-21 22:32:25,482][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999890
+[2025-10-21 22:32:25,482][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.960788, Model Loss on Main Task: 0.178718
+[2025-10-21 22:32:25,482][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 119.141637
+[2025-10-21 22:32:25,482][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 58s
+[2025-10-21 22:36:23,365][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 15--------------
+[2025-10-21 22:36:23,365][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.001187
+[2025-10-21 22:36:23,366][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -132.046946
+[2025-10-21 22:36:23,366][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999930
+[2025-10-21 22:36:23,366][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.961495, Model Loss on Main Task: 0.179289
+[2025-10-21 22:36:23,366][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 128.902254
+[2025-10-21 22:36:23,366][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 58s
+[2025-10-21 22:40:21,409][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 16--------------
+[2025-10-21 22:40:21,409][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.001296
+[2025-10-21 22:40:21,409][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -140.120495
+[2025-10-21 22:40:21,409][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999930
+[2025-10-21 22:40:21,409][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.960929, Model Loss on Main Task: 0.180031
+[2025-10-21 22:40:21,409][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 136.966285
+[2025-10-21 22:40:21,409][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 58s
+[2025-10-21 22:44:19,654][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 17--------------
+[2025-10-21 22:44:19,654][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.001454
+[2025-10-21 22:44:19,655][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -148.311953
+[2025-10-21 22:44:19,655][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999930
+[2025-10-21 22:44:19,655][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.960970, Model Loss on Main Task: 0.179572
+[2025-10-21 22:44:19,655][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 146.037752
+[2025-10-21 22:44:19,655][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 58s
+[2025-10-21 22:48:17,480][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 18--------------
+[2025-10-21 22:48:17,480][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.001554
+[2025-10-21 22:48:17,480][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -156.636981
+[2025-10-21 22:48:17,480][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999930
+[2025-10-21 22:48:17,480][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.960788, Model Loss on Main Task: 0.180773
+[2025-10-21 22:48:17,480][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 154.868058
+[2025-10-21 22:48:17,480][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 58s
+[2025-10-21 22:52:15,072][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 19--------------
+[2025-10-21 22:52:15,072][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.001711
+[2025-10-21 22:52:15,072][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -165.117423
+[2025-10-21 22:52:15,072][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999920
+[2025-10-21 22:52:15,072][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.960626, Model Loss on Main Task: 0.179695
+[2025-10-21 22:52:15,072][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 163.447088
+[2025-10-21 22:52:15,072][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 58s
+[2025-10-21 22:56:13,278][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 20--------------
+[2025-10-21 22:56:13,279][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.001813
+[2025-10-21 22:56:13,279][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -173.783759
+[2025-10-21 22:56:13,279][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999930
+[2025-10-21 22:56:13,279][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.960667, Model Loss on Main Task: 0.179852
+[2025-10-21 22:56:13,279][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 173.886062
+[2025-10-21 22:56:13,279][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 58s
+[2025-10-21 23:00:11,086][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 21--------------
+[2025-10-21 23:00:11,086][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.001986
+[2025-10-21 23:00:11,086][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -182.635092
+[2025-10-21 23:00:11,086][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999930
+[2025-10-21 23:00:11,086][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.960707, Model Loss on Main Task: 0.178815
+[2025-10-21 23:00:11,086][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 183.581419
+[2025-10-21 23:00:11,086][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 58s
+[2025-10-21 23:04:09,060][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 22--------------
+[2025-10-21 23:04:09,060][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.002121
+[2025-10-21 23:04:09,060][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -191.716267
+[2025-10-21 23:04:09,061][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999920
+[2025-10-21 23:04:09,061][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.960626, Model Loss on Main Task: 0.178758
+[2025-10-21 23:04:09,061][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 193.789171
+[2025-10-21 23:04:09,061][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 58s
+[2025-10-21 23:08:06,822][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 23--------------
+[2025-10-21 23:08:06,822][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.002350
+[2025-10-21 23:08:06,822][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -201.042591
+[2025-10-21 23:08:06,822][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999920
+[2025-10-21 23:08:06,822][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.960606, Model Loss on Main Task: 0.178158
+[2025-10-21 23:08:06,822][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 203.107129
+[2025-10-21 23:08:06,822][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 58s
+[2025-10-21 23:12:05,071][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 24--------------
+[2025-10-21 23:12:05,071][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.002657
+[2025-10-21 23:12:05,071][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -210.635924
+[2025-10-21 23:12:05,071][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999910
+[2025-10-21 23:12:05,071][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.960485, Model Loss on Main Task: 0.176474
+[2025-10-21 23:12:05,071][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 212.668641
+[2025-10-21 23:12:05,072][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 58s
+[2025-10-21 23:16:02,947][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 25--------------
+[2025-10-21 23:16:02,947][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.002945
+[2025-10-21 23:16:02,947][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -220.561393
+[2025-10-21 23:16:02,947][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999920
+[2025-10-21 23:16:02,947][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.960566, Model Loss on Main Task: 0.174481
+[2025-10-21 23:16:02,948][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 224.195779
+[2025-10-21 23:16:02,948][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 58s
+[2025-10-21 23:19:59,887][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 26--------------
+[2025-10-21 23:19:59,887][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.003390
+[2025-10-21 23:19:59,887][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -230.878769
+[2025-10-21 23:19:59,887][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999940
+[2025-10-21 23:19:59,887][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.960303, Model Loss on Main Task: 0.172143
+[2025-10-21 23:19:59,887][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 234.256575
+[2025-10-21 23:19:59,887][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 57s
+[2025-10-21 23:23:53,924][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 27--------------
+[2025-10-21 23:23:53,924][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.003980
+[2025-10-21 23:23:53,924][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -241.621055
+[2025-10-21 23:23:53,925][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999910
+[2025-10-21 23:23:53,925][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.960384, Model Loss on Main Task: 0.170411
+[2025-10-21 23:23:53,925][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 246.883422
+[2025-10-21 23:23:53,925][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 54s
+[2025-10-21 23:27:51,953][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 28--------------
+[2025-10-21 23:27:51,953][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.004806
+[2025-10-21 23:27:51,953][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -252.816372
+[2025-10-21 23:27:51,953][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999920
+[2025-10-21 23:27:51,953][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.960283, Model Loss on Main Task: 0.167575
+[2025-10-21 23:27:51,953][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 258.612630
+[2025-10-21 23:27:51,953][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 58s
+[2025-10-21 23:31:49,988][Main_framework_lib1.py][line:179][INFO] -------------Cifar100 FK Epoch: 29--------------
+[2025-10-21 23:31:49,988][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.005692
+[2025-10-21 23:31:49,988][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -264.445265
+[2025-10-21 23:31:49,988][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999930
+[2025-10-21 23:31:49,988][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.959879, Model Loss on Main Task: 0.167871
+[2025-10-21 23:31:49,989][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 273.315178
+[2025-10-21 23:31:49,989][Main_framework_lib1.py][line:185][INFO] Epoch complete in 3m 58s

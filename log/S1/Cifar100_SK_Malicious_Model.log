@@ -1,0 +1,18 @@
+[2025-10-21 23:34:07,127][Main_framework_lib1.py][line:251][INFO] -------------Cifar100 SK Epoch: 0--------------
+[2025-10-21 23:34:07,127][Main_framework_lib1.py][line:252][INFO] Model Train Loss: 0.127734
+[2025-10-21 23:34:07,127][Main_framework_lib1.py][line:253][INFO] Model Accuracy on Local Train Dataset: 0.982540
+[2025-10-21 23:34:07,127][Main_framework_lib1.py][line:254][INFO] Model Accuracy on Main Task: 0.999253, Model Loss on Main Task: 0.046305
+[2025-10-21 23:34:07,127][Main_framework_lib1.py][line:255][INFO] Model Accuracy on Target Class: 0.246000, Model Loss on Target Class: 2.459608
+[2025-10-21 23:34:07,127][Main_framework_lib1.py][line:256][INFO] Epoch complete in 2m 17s
+[2025-10-21 23:36:23,661][Main_framework_lib1.py][line:251][INFO] -------------Cifar100 SK Epoch: 1--------------
+[2025-10-21 23:36:23,661][Main_framework_lib1.py][line:252][INFO] Model Train Loss: 0.180011
+[2025-10-21 23:36:23,661][Main_framework_lib1.py][line:253][INFO] Model Accuracy on Local Train Dataset: 0.967230
+[2025-10-21 23:36:23,661][Main_framework_lib1.py][line:254][INFO] Model Accuracy on Main Task: 0.998121, Model Loss on Main Task: 0.064737
+[2025-10-21 23:36:23,661][Main_framework_lib1.py][line:255][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 16.432145
+[2025-10-21 23:36:23,661][Main_framework_lib1.py][line:256][INFO] Epoch complete in 2m 17s
+[2025-10-21 23:38:40,242][Main_framework_lib1.py][line:251][INFO] -------------Cifar100 SK Epoch: 2--------------
+[2025-10-21 23:38:40,242][Main_framework_lib1.py][line:252][INFO] Model Train Loss: 0.214932
+[2025-10-21 23:38:40,242][Main_framework_lib1.py][line:253][INFO] Model Accuracy on Local Train Dataset: 0.956970
+[2025-10-21 23:38:40,242][Main_framework_lib1.py][line:254][INFO] Model Accuracy on Main Task: 0.993798, Model Loss on Main Task: 0.091390
+[2025-10-21 23:38:40,242][Main_framework_lib1.py][line:255][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 37.340153
+[2025-10-21 23:38:40,242][Main_framework_lib1.py][line:256][INFO] Epoch complete in 2m 17s

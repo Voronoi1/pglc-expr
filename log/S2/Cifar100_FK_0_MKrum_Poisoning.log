@@ -1,0 +1,180 @@
+[2025-10-26 21:05:43,608][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 0--------------
+[2025-10-26 21:05:43,608][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000636
+[2025-10-26 21:05:43,608][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.894356, Model Train Loss: 1.565653
+[2025-10-26 21:05:43,608][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960040, Model Loss on Main Task: 0.166559
+[2025-10-26 21:05:43,608][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 274.588082
+[2025-10-26 21:05:43,608][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 508m 14s
+[2025-10-27 05:02:08,448][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 1--------------
+[2025-10-27 05:02:08,448][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000670
+[2025-10-27 05:02:08,448][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.945847, Model Train Loss: 2.386149
+[2025-10-27 05:02:08,448][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960303, Model Loss on Main Task: 0.166519
+[2025-10-27 05:02:08,448][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 274.537160
+[2025-10-27 05:02:08,448][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 475m 1s
+[2025-10-27 12:55:23,725][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 2--------------
+[2025-10-27 12:55:23,725][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000643
+[2025-10-27 12:55:23,725][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.945649, Model Train Loss: 2.386233
+[2025-10-27 12:55:23,725][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960283, Model Loss on Main Task: 0.166232
+[2025-10-27 12:55:23,725][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 274.500174
+[2025-10-27 12:55:23,725][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 471m 51s
+[2025-10-27 20:54:44,760][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 3--------------
+[2025-10-27 20:54:44,762][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000572
+[2025-10-27 20:54:44,762][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.945651, Model Train Loss: 2.386250
+[2025-10-27 20:54:44,762][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960162, Model Loss on Main Task: 0.166836
+[2025-10-27 20:54:44,762][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 274.540049
+[2025-10-27 20:54:44,762][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 477m 56s
+[2025-10-28 05:27:26,730][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 4--------------
+[2025-10-28 05:27:26,730][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000614
+[2025-10-28 05:27:26,730][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.945728, Model Train Loss: 2.386363
+[2025-10-28 05:27:26,730][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960404, Model Loss on Main Task: 0.166492
+[2025-10-28 05:27:26,730][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 273.462842
+[2025-10-28 05:27:26,730][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 511m 18s
+[2025-10-28 14:07:15,136][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 5--------------
+[2025-10-28 14:07:15,152][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000595
+[2025-10-28 14:07:15,152][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.945651, Model Train Loss: 2.385510
+[2025-10-28 14:07:15,152][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960465, Model Loss on Main Task: 0.167311
+[2025-10-28 14:07:15,152][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 274.205207
+[2025-10-28 14:07:15,152][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 518m 20s
+[2025-10-28 22:44:09,027][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 6--------------
+[2025-10-28 22:44:09,027][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000627
+[2025-10-28 22:44:09,027][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.945782, Model Train Loss: 2.385616
+[2025-10-28 22:44:09,028][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960162, Model Loss on Main Task: 0.166427
+[2025-10-28 22:44:09,028][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 274.680324
+[2025-10-28 22:44:09,028][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 515m 25s
+[2025-10-29 07:30:06,444][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 7--------------
+[2025-10-29 07:30:06,444][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000595
+[2025-10-29 07:30:06,444][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.945684, Model Train Loss: 2.386460
+[2025-10-29 07:30:06,444][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960485, Model Loss on Main Task: 0.166670
+[2025-10-29 07:30:06,444][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 274.976522
+[2025-10-29 07:30:06,444][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 524m 27s
+[2025-10-29 16:16:55,219][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 8--------------
+[2025-10-29 16:16:55,219][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000623
+[2025-10-29 16:16:55,219][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.945668, Model Train Loss: 2.387021
+[2025-10-29 16:16:55,219][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960242, Model Loss on Main Task: 0.166828
+[2025-10-29 16:16:55,219][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 273.359829
+[2025-10-29 16:16:55,219][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 525m 20s
+[2025-10-30 00:41:08,125][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 9--------------
+[2025-10-30 00:41:08,125][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000572
+[2025-10-30 00:41:08,125][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.945740, Model Train Loss: 2.385890
+[2025-10-30 00:41:08,125][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960242, Model Loss on Main Task: 0.166404
+[2025-10-30 00:41:08,125][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 275.060744
+[2025-10-30 00:41:08,125][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 502m 43s
+[2025-10-30 08:44:12,925][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 10--------------
+[2025-10-30 08:44:12,926][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000696
+[2025-10-30 08:44:12,926][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.945727, Model Train Loss: 2.386275
+[2025-10-30 08:44:12,926][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960444, Model Loss on Main Task: 0.166631
+[2025-10-30 08:44:12,926][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 275.138164
+[2025-10-30 08:44:12,926][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 481m 41s
+[2025-10-30 16:46:14,246][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 11--------------
+[2025-10-30 16:46:14,246][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000516
+[2025-10-30 16:46:14,246][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.945746, Model Train Loss: 2.386010
+[2025-10-30 16:46:14,246][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960323, Model Loss on Main Task: 0.166839
+[2025-10-30 16:46:14,246][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 274.670623
+[2025-10-30 16:46:14,246][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 480m 36s
+[2025-10-31 00:53:26,554][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 12--------------
+[2025-10-31 00:53:26,554][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000677
+[2025-10-31 00:53:26,554][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.945707, Model Train Loss: 2.385867
+[2025-10-31 00:53:26,554][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960444, Model Loss on Main Task: 0.166952
+[2025-10-31 00:53:26,554][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 273.925439
+[2025-10-31 00:53:26,554][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 485m 47s
+[2025-10-31 09:02:04,617][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 13--------------
+[2025-10-31 09:02:04,618][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000581
+[2025-10-31 09:02:04,618][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.945606, Model Train Loss: 2.386871
+[2025-10-31 09:02:04,618][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960525, Model Loss on Main Task: 0.166649
+[2025-10-31 09:02:04,618][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 274.422287
+[2025-10-31 09:02:04,618][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 487m 13s
+[2025-10-31 17:09:14,440][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 14--------------
+[2025-10-31 17:09:14,440][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000691
+[2025-10-31 17:09:14,440][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.945727, Model Train Loss: 2.386112
+[2025-10-31 17:09:14,440][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960242, Model Loss on Main Task: 0.166823
+[2025-10-31 17:09:14,440][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 274.350894
+[2025-10-31 17:09:14,440][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 485m 44s
+[2025-11-01 01:14:59,723][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 15--------------
+[2025-11-01 01:14:59,724][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000662
+[2025-11-01 01:14:59,724][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.945688, Model Train Loss: 2.385500
+[2025-11-01 01:14:59,724][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960162, Model Loss on Main Task: 0.166831
+[2025-11-01 01:14:59,724][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 273.963736
+[2025-11-01 01:14:59,724][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 484m 21s
+[2025-11-01 09:20:24,302][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 16--------------
+[2025-11-01 09:20:24,302][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000666
+[2025-11-01 09:20:24,302][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.945618, Model Train Loss: 2.386057
+[2025-11-01 09:20:24,302][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960242, Model Loss on Main Task: 0.166479
+[2025-11-01 09:20:24,302][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 274.422793
+[2025-11-01 09:20:24,303][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 483m 60s
+[2025-11-01 17:41:34,330][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 17--------------
+[2025-11-01 17:41:34,330][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000524
+[2025-11-01 17:41:34,330][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.945678, Model Train Loss: 2.385760
+[2025-11-01 17:41:34,330][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960242, Model Loss on Main Task: 0.165952
+[2025-11-01 17:41:34,330][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 273.865817
+[2025-11-01 17:41:34,330][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 499m 46s
+[2025-11-02 02:21:36,825][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 18--------------
+[2025-11-02 02:21:36,825][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000604
+[2025-11-02 02:21:36,825][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.945641, Model Train Loss: 2.386827
+[2025-11-02 02:21:36,825][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960182, Model Loss on Main Task: 0.166647
+[2025-11-02 02:21:36,825][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 274.689064
+[2025-11-02 02:21:36,825][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 518m 35s
+[2025-11-02 11:02:35,478][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 19--------------
+[2025-11-02 11:02:35,478][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000705
+[2025-11-02 11:02:35,478][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.945767, Model Train Loss: 2.385490
+[2025-11-02 11:02:35,478][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960242, Model Loss on Main Task: 0.166423
+[2025-11-02 11:02:35,478][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 274.306425
+[2025-11-02 11:02:35,478][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 519m 30s
+[2025-11-02 19:42:56,887][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 20--------------
+[2025-11-02 19:42:56,887][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000638
+[2025-11-02 19:42:56,887][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.945744, Model Train Loss: 2.386991
+[2025-11-02 19:42:56,887][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960263, Model Loss on Main Task: 0.166721
+[2025-11-02 19:42:56,887][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 274.005882
+[2025-11-02 19:42:56,887][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 518m 52s
+[2025-11-03 04:22:33,060][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 21--------------
+[2025-11-03 04:22:33,060][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000621
+[2025-11-03 04:22:33,060][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.945737, Model Train Loss: 2.385855
+[2025-11-03 04:22:33,060][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960424, Model Loss on Main Task: 0.166950
+[2025-11-03 04:22:33,060][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 275.011848
+[2025-11-03 04:22:33,060][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 518m 9s
+[2025-11-03 13:04:28,155][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 22--------------
+[2025-11-03 13:04:28,155][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000579
+[2025-11-03 13:04:28,155][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.945762, Model Train Loss: 2.386577
+[2025-11-03 13:04:28,155][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960343, Model Loss on Main Task: 0.166096
+[2025-11-03 13:04:28,155][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 274.236296
+[2025-11-03 13:04:28,155][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 520m 27s
+[2025-11-03 21:44:20,432][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 23--------------
+[2025-11-03 21:44:20,432][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000624
+[2025-11-03 21:44:20,432][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.945787, Model Train Loss: 2.385433
+[2025-11-03 21:44:20,432][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960141, Model Loss on Main Task: 0.166489
+[2025-11-03 21:44:20,432][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 274.691257
+[2025-11-03 21:44:20,432][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 518m 25s
+[2025-11-04 06:24:41,965][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 24--------------
+[2025-11-04 06:24:41,965][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000587
+[2025-11-04 06:24:41,965][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.945701, Model Train Loss: 2.385473
+[2025-11-04 06:24:41,965][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960283, Model Loss on Main Task: 0.166829
+[2025-11-04 06:24:41,965][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 274.950185
+[2025-11-04 06:24:41,965][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 518m 53s
+[2025-11-04 15:00:09,771][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 25--------------
+[2025-11-04 15:00:09,771][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000577
+[2025-11-04 15:00:09,771][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.945809, Model Train Loss: 2.386076
+[2025-11-04 15:00:09,771][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960485, Model Loss on Main Task: 0.166769
+[2025-11-04 15:00:09,771][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 273.910523
+[2025-11-04 15:00:09,771][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 514m 0s
+[2025-11-04 23:38:20,085][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 26--------------
+[2025-11-04 23:38:20,085][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000591
+[2025-11-04 23:38:20,085][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.945764, Model Train Loss: 2.385978
+[2025-11-04 23:38:20,085][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960202, Model Loss on Main Task: 0.166451
+[2025-11-04 23:38:20,085][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 274.371410
+[2025-11-04 23:38:20,085][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 516m 43s
+[2025-11-05 08:14:27,751][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 27--------------
+[2025-11-05 08:14:27,751][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000588
+[2025-11-05 08:14:27,751][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.945587, Model Train Loss: 2.386623
+[2025-11-05 08:14:27,751][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960040, Model Loss on Main Task: 0.166314
+[2025-11-05 08:14:27,751][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 274.284715
+[2025-11-05 08:14:27,751][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 514m 40s
+[2025-11-05 16:54:31,347][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 28--------------
+[2025-11-05 16:54:31,347][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000549
+[2025-11-05 16:54:31,347][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.945648, Model Train Loss: 2.385762
+[2025-11-05 16:54:31,347][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960283, Model Loss on Main Task: 0.166232
+[2025-11-05 16:54:31,347][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 274.481817
+[2025-11-05 16:54:31,347][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 518m 35s
+[2025-11-06 01:36:01,144][Main-PoisoningGlobalModel.py][line:314][INFO] -------------Epoch: 29--------------
+[2025-11-06 01:36:01,144][Main-PoisoningGlobalModel.py][line:315][INFO] Model Distance: 0.000666
+[2025-11-06 01:36:01,144][Main-PoisoningGlobalModel.py][line:316][INFO] Model Train Acc: 0.945837, Model Train Loss: 2.386017
+[2025-11-06 01:36:01,144][Main-PoisoningGlobalModel.py][line:317][INFO] Model Accuracy on Main Task: 0.960101, Model Loss on Main Task: 0.166777
+[2025-11-06 01:36:01,144][Main-PoisoningGlobalModel.py][line:318][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 272.896446
+[2025-11-06 01:36:01,144][Main-PoisoningGlobalModel.py][line:319][INFO] Epoch complete in 520m 2s

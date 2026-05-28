@@ -1,0 +1,210 @@
+[2025-10-24 18:11:46,948][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 0--------------
+[2025-10-24 18:11:46,948][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 2.100061
+[2025-10-24 18:11:46,948][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -22.027660
+[2025-10-24 18:11:46,948][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.527200
+[2025-10-24 18:11:46,948][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.743909, Model Loss on Main Task: 1.034601
+[2025-10-24 18:11:46,948][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 25.056712
+[2025-10-24 18:11:46,948][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 10s
+[2025-10-24 18:24:57,125][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 1--------------
+[2025-10-24 18:24:57,128][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.765633
+[2025-10-24 18:24:57,128][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -36.677975
+[2025-10-24 18:24:57,128][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.803240
+[2025-10-24 18:24:57,128][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.855922, Model Loss on Main Task: 0.599756
+[2025-10-24 18:24:57,128][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 38.615147
+[2025-10-24 18:24:57,129][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 10s
+[2025-10-24 18:38:09,056][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 2--------------
+[2025-10-24 18:38:09,056][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.302295
+[2025-10-24 18:38:09,056][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -50.943007
+[2025-10-24 18:38:09,056][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.919520
+[2025-10-24 18:38:09,056][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.919247, Model Loss on Main Task: 0.370593
+[2025-10-24 18:38:09,056][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 50.088313
+[2025-10-24 18:38:09,056][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 12s
+[2025-10-24 18:51:20,148][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 3--------------
+[2025-10-24 18:51:20,148][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.112685
+[2025-10-24 18:51:20,148][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -65.639153
+[2025-10-24 18:51:20,148][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.969720
+[2025-10-24 18:51:20,148][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.947166, Model Loss on Main Task: 0.277750
+[2025-10-24 18:51:20,148][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 62.180873
+[2025-10-24 18:51:20,148][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 11s
+[2025-10-24 19:04:31,965][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 4--------------
+[2025-10-24 19:04:31,965][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.033583
+[2025-10-24 19:04:31,965][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -80.054995
+[2025-10-24 19:04:31,965][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.991920
+[2025-10-24 19:04:31,965][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.953807, Model Loss on Main Task: 0.253109
+[2025-10-24 19:04:31,965][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 76.223849
+[2025-10-24 19:04:31,965][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 12s
+[2025-10-24 19:17:42,881][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 5--------------
+[2025-10-24 19:17:42,881][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.013483
+[2025-10-24 19:17:42,881][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -93.952128
+[2025-10-24 19:17:42,881][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.997440
+[2025-10-24 19:17:42,881][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.954103, Model Loss on Main Task: 0.252970
+[2025-10-24 19:17:42,881][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 91.742175
+[2025-10-24 19:17:42,881][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 11s
+[2025-10-24 19:30:53,951][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 6--------------
+[2025-10-24 19:30:53,951][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.005541
+[2025-10-24 19:30:53,966][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -108.375092
+[2025-10-24 19:30:53,966][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999360
+[2025-10-24 19:30:53,966][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.956599, Model Loss on Main Task: 0.244309
+[2025-10-24 19:30:53,966][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 102.706049
+[2025-10-24 19:30:53,966][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 11s
+[2025-10-24 19:44:02,894][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 7--------------
+[2025-10-24 19:44:02,894][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.002913
+[2025-10-24 19:44:02,894][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -122.625238
+[2025-10-24 19:44:02,894][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999680
+[2025-10-24 19:44:02,894][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.957530, Model Loss on Main Task: 0.244832
+[2025-10-24 19:44:02,894][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 114.341327
+[2025-10-24 19:44:02,894][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 9s
+[2025-10-24 19:57:11,535][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 8--------------
+[2025-10-24 19:57:11,535][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.002313
+[2025-10-24 19:57:11,535][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -137.005949
+[2025-10-24 19:57:11,535][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999740
+[2025-10-24 19:57:11,535][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.957614, Model Loss on Main Task: 0.247418
+[2025-10-24 19:57:11,535][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 126.686692
+[2025-10-24 19:57:11,535][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 9s
+[2025-10-24 20:10:21,666][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 9--------------
+[2025-10-24 20:10:21,666][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.001688
+[2025-10-24 20:10:21,666][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -151.721601
+[2025-10-24 20:10:21,666][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999820
+[2025-10-24 20:10:21,666][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.957614, Model Loss on Main Task: 0.246142
+[2025-10-24 20:10:21,666][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 139.758273
+[2025-10-24 20:10:21,666][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 10s
+[2025-10-24 20:23:31,233][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 10--------------
+[2025-10-24 20:23:31,240][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.001491
+[2025-10-24 20:23:31,240][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -166.679734
+[2025-10-24 20:23:31,240][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999820
+[2025-10-24 20:23:31,240][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.958249, Model Loss on Main Task: 0.247908
+[2025-10-24 20:23:31,240][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 154.525197
+[2025-10-24 20:23:31,240][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 10s
+[2025-10-24 20:36:43,578][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 11--------------
+[2025-10-24 20:36:43,578][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.001230
+[2025-10-24 20:36:43,578][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -182.145997
+[2025-10-24 20:36:43,578][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999900
+[2025-10-24 20:36:43,578][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.958333, Model Loss on Main Task: 0.250214
+[2025-10-24 20:36:43,578][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 167.521457
+[2025-10-24 20:36:43,578][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 12s
+[2025-10-24 20:49:51,365][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 12--------------
+[2025-10-24 20:49:51,365][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.000863
+[2025-10-24 20:49:51,365][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -198.005754
+[2025-10-24 20:49:51,365][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999920
+[2025-10-24 20:49:51,365][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.958629, Model Loss on Main Task: 0.248797
+[2025-10-24 20:49:51,365][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 181.103844
+[2025-10-24 20:49:51,365][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 8s
+[2025-10-24 21:03:02,273][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 13--------------
+[2025-10-24 21:03:02,273][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.000756
+[2025-10-24 21:03:02,273][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -214.414545
+[2025-10-24 21:03:02,273][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999940
+[2025-10-24 21:03:02,273][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.959687, Model Loss on Main Task: 0.249236
+[2025-10-24 21:03:02,273][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 198.006885
+[2025-10-24 21:03:02,273][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 11s
+[2025-10-24 21:16:13,508][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 14--------------
+[2025-10-24 21:16:13,508][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.000795
+[2025-10-24 21:16:13,508][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -231.288224
+[2025-10-24 21:16:13,508][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999940
+[2025-10-24 21:16:13,508][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.959602, Model Loss on Main Task: 0.252483
+[2025-10-24 21:16:13,508][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 214.875625
+[2025-10-24 21:16:13,508][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 11s
+[2025-10-24 21:29:22,456][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 15--------------
+[2025-10-24 21:29:22,456][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.000580
+[2025-10-24 21:29:22,456][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -248.934500
+[2025-10-24 21:29:22,456][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999900
+[2025-10-24 21:29:22,456][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.959349, Model Loss on Main Task: 0.251206
+[2025-10-24 21:29:22,456][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 228.810103
+[2025-10-24 21:29:22,456][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 9s
+[2025-10-24 21:42:32,074][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 16--------------
+[2025-10-24 21:42:32,084][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.000590
+[2025-10-24 21:42:32,084][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -267.275288
+[2025-10-24 21:42:32,084][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999940
+[2025-10-24 21:42:32,084][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.959349, Model Loss on Main Task: 0.251287
+[2025-10-24 21:42:32,084][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 244.635906
+[2025-10-24 21:42:32,084][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 10s
+[2025-10-24 21:55:39,749][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 17--------------
+[2025-10-24 21:55:39,749][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.000568
+[2025-10-24 21:55:39,749][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -286.353021
+[2025-10-24 21:55:39,749][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999940
+[2025-10-24 21:55:39,749][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.958926, Model Loss on Main Task: 0.254598
+[2025-10-24 21:55:39,749][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 266.117506
+[2025-10-24 21:55:39,749][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 8s
+[2025-10-24 22:08:48,485][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 18--------------
+[2025-10-24 22:08:48,485][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.000655
+[2025-10-24 22:08:48,485][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -306.214404
+[2025-10-24 22:08:48,485][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999940
+[2025-10-24 22:08:48,485][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.958629, Model Loss on Main Task: 0.254684
+[2025-10-24 22:08:48,485][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 284.249764
+[2025-10-24 22:08:48,485][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 9s
+[2025-10-24 22:21:58,453][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 19--------------
+[2025-10-24 22:21:58,453][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.000837
+[2025-10-24 22:21:58,453][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -326.961504
+[2025-10-24 22:21:58,453][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999880
+[2025-10-24 22:21:58,453][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.959010, Model Loss on Main Task: 0.254493
+[2025-10-24 22:21:58,453][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 303.449547
+[2025-10-24 22:21:58,453][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 10s
+[2025-10-24 22:35:07,378][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 20--------------
+[2025-10-24 22:35:07,378][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.000928
+[2025-10-24 22:35:07,378][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -348.711793
+[2025-10-24 22:35:07,378][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999860
+[2025-10-24 22:35:07,378][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.958460, Model Loss on Main Task: 0.253525
+[2025-10-24 22:35:07,378][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 326.337830
+[2025-10-24 22:35:07,378][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 9s
+[2025-10-24 22:48:16,366][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 21--------------
+[2025-10-24 22:48:16,366][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.000894
+[2025-10-24 22:48:16,366][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -371.595949
+[2025-10-24 22:48:16,366][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999920
+[2025-10-24 22:48:16,366][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.958883, Model Loss on Main Task: 0.253785
+[2025-10-24 22:48:16,366][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 345.782487
+[2025-10-24 22:48:16,366][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 9s
+[2025-10-24 23:01:27,655][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 22--------------
+[2025-10-24 23:01:27,655][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.001049
+[2025-10-24 23:01:27,655][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -395.716585
+[2025-10-24 23:01:27,655][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999860
+[2025-10-24 23:01:27,655][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.958799, Model Loss on Main Task: 0.254201
+[2025-10-24 23:01:27,655][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 372.205325
+[2025-10-24 23:01:27,655][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 11s
+[2025-10-24 23:14:38,416][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 23--------------
+[2025-10-24 23:14:38,416][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.001153
+[2025-10-24 23:14:38,416][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -421.219863
+[2025-10-24 23:14:38,416][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999820
+[2025-10-24 23:14:38,416][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.958291, Model Loss on Main Task: 0.253132
+[2025-10-24 23:14:38,416][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 396.734618
+[2025-10-24 23:14:38,416][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 11s
+[2025-10-24 23:27:48,924][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 24--------------
+[2025-10-24 23:27:48,924][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.001148
+[2025-10-24 23:27:48,924][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -448.397789
+[2025-10-24 23:27:48,924][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999920
+[2025-10-24 23:27:48,924][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.958206, Model Loss on Main Task: 0.249444
+[2025-10-24 23:27:48,924][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 426.454185
+[2025-10-24 23:27:48,924][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 11s
+[2025-10-24 23:41:00,297][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 25--------------
+[2025-10-24 23:41:00,297][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.001566
+[2025-10-24 23:41:00,297][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -477.403956
+[2025-10-24 23:41:00,297][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999880
+[2025-10-24 23:41:00,297][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.958376, Model Loss on Main Task: 0.247510
+[2025-10-24 23:41:00,297][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 459.588147
+[2025-10-24 23:41:00,297][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 11s
+[2025-10-24 23:54:07,706][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 26--------------
+[2025-10-24 23:54:07,706][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.001746
+[2025-10-24 23:54:07,706][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -508.643342
+[2025-10-24 23:54:07,706][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999900
+[2025-10-24 23:54:07,706][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.957445, Model Loss on Main Task: 0.242093
+[2025-10-24 23:54:07,706][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 488.619583
+[2025-10-24 23:54:07,706][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 7s
+[2025-10-25 00:07:14,779][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 27--------------
+[2025-10-25 00:07:14,779][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.002160
+[2025-10-25 00:07:14,779][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -542.641948
+[2025-10-25 00:07:14,779][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999740
+[2025-10-25 00:07:14,779][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.957741, Model Loss on Main Task: 0.233157
+[2025-10-25 00:07:14,779][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 528.316821
+[2025-10-25 00:07:14,779][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 7s
+[2025-10-25 00:20:25,169][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 28--------------
+[2025-10-25 00:20:25,169][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.002693
+[2025-10-25 00:20:25,169][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -580.106264
+[2025-10-25 00:20:25,169][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999820
+[2025-10-25 00:20:25,169][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.957022, Model Loss on Main Task: 0.221239
+[2025-10-25 00:20:25,169][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 565.276157
+[2025-10-25 00:20:25,169][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 10s
+[2025-10-25 00:33:35,148][Main_framework_lib1.py][line:179][INFO] -------------CalTech256 FK Epoch: 29--------------
+[2025-10-25 00:33:35,148][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.004187
+[2025-10-25 00:33:35,148][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -621.163545
+[2025-10-25 00:33:35,148][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999800
+[2025-10-25 00:33:35,148][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.956472, Model Loss on Main Task: 0.213163
+[2025-10-25 00:33:35,148][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 622.530375
+[2025-10-25 00:33:35,148][Main_framework_lib1.py][line:185][INFO] Epoch complete in 13m 10s

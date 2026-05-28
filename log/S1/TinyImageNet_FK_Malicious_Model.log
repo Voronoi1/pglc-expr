@@ -1,0 +1,210 @@
+[2025-10-23 20:24:08,994][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 0--------------
+[2025-10-23 20:24:08,994][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 1.594123
+[2025-10-23 20:24:08,994][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -37.334087
+[2025-10-23 20:24:08,994][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.614850
+[2025-10-23 20:24:08,994][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.799799, Model Loss on Main Task: 0.775805
+[2025-10-23 20:24:08,994][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 56.199928
+[2025-10-23 20:24:08,994][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 47s
+[2025-10-23 20:40:50,603][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 1--------------
+[2025-10-23 20:40:50,603][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.430935
+[2025-10-23 20:40:50,603][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -85.357774
+[2025-10-23 20:40:50,603][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.892323
+[2025-10-23 20:40:50,603][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.926704, Model Loss on Main Task: 0.309805
+[2025-10-23 20:40:50,603][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 103.232751
+[2025-10-23 20:40:50,603][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 42s
+[2025-10-23 20:57:36,100][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 2--------------
+[2025-10-23 20:57:36,100][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.113040
+[2025-10-23 20:57:36,100][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -135.273911
+[2025-10-23 20:57:36,100][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.974413
+[2025-10-23 20:57:36,100][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.966543, Model Loss on Main Task: 0.173353
+[2025-10-23 20:57:36,100][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 149.808292
+[2025-10-23 20:57:36,100][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 45s
+[2025-10-23 21:14:21,042][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 3--------------
+[2025-10-23 21:14:21,042][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.027392
+[2025-10-23 21:14:21,042][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -187.965169
+[2025-10-23 21:14:21,042][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.995390
+[2025-10-23 21:14:21,042][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.976040, Model Loss on Main Task: 0.138755
+[2025-10-23 21:14:21,042][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 199.604833
+[2025-10-23 21:14:21,042][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 45s
+[2025-10-23 21:31:09,189][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 4--------------
+[2025-10-23 21:31:09,189][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.006785
+[2025-10-23 21:31:09,189][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -244.941028
+[2025-10-23 21:31:09,189][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999433
+[2025-10-23 21:31:09,189][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.976724, Model Loss on Main Task: 0.136781
+[2025-10-23 21:31:09,189][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 249.412019
+[2025-10-23 21:31:09,189][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 48s
+[2025-10-23 21:48:00,457][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 5--------------
+[2025-10-23 21:48:00,457][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.003546
+[2025-10-23 21:48:00,457][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -308.695890
+[2025-10-23 21:48:00,457][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999723
+[2025-10-23 21:48:00,457][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.976442, Model Loss on Main Task: 0.141327
+[2025-10-23 21:48:00,457][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 307.428649
+[2025-10-23 21:48:00,457][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 51s
+[2025-10-23 22:04:43,013][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 6--------------
+[2025-10-23 22:04:43,013][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.002802
+[2025-10-23 22:04:43,013][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -382.431397
+[2025-10-23 22:04:43,013][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999753
+[2025-10-23 22:04:43,013][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.970191, Model Loss on Main Task: 0.166643
+[2025-10-23 22:04:43,013][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 358.983848
+[2025-10-23 22:04:43,013][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 43s
+[2025-10-23 22:21:25,886][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 7--------------
+[2025-10-23 22:21:25,886][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.003159
+[2025-10-23 22:21:25,886][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -471.112090
+[2025-10-23 22:21:25,886][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999687
+[2025-10-23 22:21:25,886][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.881508, Model Loss on Main Task: 0.462011
+[2025-10-23 22:21:25,886][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 379.013399
+[2025-10-23 22:21:25,886][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 43s
+[2025-10-23 22:38:02,349][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 8--------------
+[2025-10-23 22:38:02,349][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.004750
+[2025-10-23 22:38:02,349][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -585.824189
+[2025-10-23 22:38:02,349][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.999383
+[2025-10-23 22:38:02,349][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.433809, Model Loss on Main Task: 2.898185
+[2025-10-23 22:38:02,349][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 361.066559
+[2025-10-23 22:38:02,349][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 36s
+[2025-10-23 22:54:43,082][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 9--------------
+[2025-10-23 22:54:43,083][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.012706
+[2025-10-23 22:54:43,083][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -732.405336
+[2025-10-23 22:54:43,083][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.997733
+[2025-10-23 22:54:43,083][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.064312, Model Loss on Main Task: 10.029654
+[2025-10-23 22:54:43,083][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 486.520680
+[2025-10-23 22:54:43,083][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 41s
+[2025-10-23 23:11:20,239][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 10--------------
+[2025-10-23 23:11:20,239][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.035641
+[2025-10-23 23:11:20,239][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -915.226949
+[2025-10-23 23:11:20,239][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.993133
+[2025-10-23 23:11:20,239][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.009307, Model Loss on Main Task: 13.785560
+[2025-10-23 23:11:20,239][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 667.247086
+[2025-10-23 23:11:20,239][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 37s
+[2025-10-23 23:28:07,927][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 11--------------
+[2025-10-23 23:28:07,927][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.307434
+[2025-10-23 23:28:07,927][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -1072.552418
+[2025-10-23 23:28:07,927][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.914073
+[2025-10-23 23:28:07,927][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.005025, Model Loss on Main Task: 34.163722
+[2025-10-23 23:28:07,931][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 879.850056
+[2025-10-23 23:28:07,931][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 48s
+[2025-10-23 23:44:50,707][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 12--------------
+[2025-10-23 23:44:50,722][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.253716
+[2025-10-23 23:44:50,722][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -1332.617200
+[2025-10-23 23:44:50,722][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.938237
+[2025-10-23 23:44:50,722][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.005025, Model Loss on Main Task: 90.425158
+[2025-10-23 23:44:50,722][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 1047.451292
+[2025-10-23 23:44:50,722][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 43s
+[2025-10-24 00:01:37,562][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 13--------------
+[2025-10-24 00:01:37,562][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.341908
+[2025-10-24 00:01:37,562][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -1657.437880
+[2025-10-24 00:01:37,562][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.938880
+[2025-10-24 00:01:37,562][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.005025, Model Loss on Main Task: 145.181071
+[2025-10-24 00:01:37,562][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 1400.001348
+[2025-10-24 00:01:37,562][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 47s
+[2025-10-24 00:18:20,354][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 14--------------
+[2025-10-24 00:18:20,369][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 0.542588
+[2025-10-24 00:18:20,369][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -1935.455832
+[2025-10-24 00:18:20,369][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.912793
+[2025-10-24 00:18:20,369][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.005025, Model Loss on Main Task: 147.071246
+[2025-10-24 00:18:20,369][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 3592.906105
+[2025-10-24 00:18:20,369][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 43s
+[2025-10-24 00:34:54,178][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 15--------------
+[2025-10-24 00:34:54,178][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 1.137988
+[2025-10-24 00:34:54,178][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -2656.727935
+[2025-10-24 00:34:54,178][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.892470
+[2025-10-24 00:34:54,178][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.005025, Model Loss on Main Task: 257.435879
+[2025-10-24 00:34:54,178][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 4489.080001
+[2025-10-24 00:34:54,178][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 34s
+[2025-10-24 00:51:26,885][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 16--------------
+[2025-10-24 00:51:26,885][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 2.072183
+[2025-10-24 00:51:26,885][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -3462.482010
+[2025-10-24 00:51:26,885][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.843290
+[2025-10-24 00:51:26,885][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.005025, Model Loss on Main Task: 385.899912
+[2025-10-24 00:51:26,885][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 5536.248868
+[2025-10-24 00:51:26,885][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 33s
+[2025-10-24 01:08:04,009][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 17--------------
+[2025-10-24 01:08:04,009][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 3.212364
+[2025-10-24 01:08:04,009][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -4481.949742
+[2025-10-24 01:08:04,009][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.756090
+[2025-10-24 01:08:04,009][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.005025, Model Loss on Main Task: 499.384901
+[2025-10-24 01:08:04,009][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 6988.167421
+[2025-10-24 01:08:04,009][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 37s
+[2025-10-24 01:24:41,423][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 18--------------
+[2025-10-24 01:24:41,423][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 2.847131
+[2025-10-24 01:24:41,423][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -5800.664629
+[2025-10-24 01:24:41,423][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.897340
+[2025-10-24 01:24:41,423][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.005025, Model Loss on Main Task: 697.129563
+[2025-10-24 01:24:41,423][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 8745.866409
+[2025-10-24 01:24:41,423][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 37s
+[2025-10-24 01:41:19,070][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 19--------------
+[2025-10-24 01:41:19,070][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 4.435851
+[2025-10-24 01:41:19,070][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -7546.825336
+[2025-10-24 01:41:19,070][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.821360
+[2025-10-24 01:41:19,070][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.005025, Model Loss on Main Task: 898.847681
+[2025-10-24 01:41:19,070][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 10096.595038
+[2025-10-24 01:41:19,070][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 38s
+[2025-10-24 01:58:01,405][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 20--------------
+[2025-10-24 01:58:01,405][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 5.738835
+[2025-10-24 01:58:01,405][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -9833.699593
+[2025-10-24 01:58:01,405][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.794693
+[2025-10-24 01:58:01,405][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.005025, Model Loss on Main Task: 1283.715204
+[2025-10-24 01:58:01,405][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 13914.619188
+[2025-10-24 01:58:01,420][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 42s
+[2025-10-24 02:14:49,785][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 21--------------
+[2025-10-24 02:14:49,785][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 7.412249
+[2025-10-24 02:14:49,785][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -12826.020619
+[2025-10-24 02:14:49,785][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.799863
+[2025-10-24 02:14:49,785][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.005025, Model Loss on Main Task: 1319.121460
+[2025-10-24 02:14:49,785][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 12685.584486
+[2025-10-24 02:14:49,785][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 48s
+[2025-10-24 02:31:34,127][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 22--------------
+[2025-10-24 02:31:34,127][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 9.909374
+[2025-10-24 02:31:34,127][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -16757.736253
+[2025-10-24 02:31:34,127][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.714360
+[2025-10-24 02:31:34,127][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.005025, Model Loss on Main Task: 2161.789815
+[2025-10-24 02:31:34,127][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 21664.780660
+[2025-10-24 02:31:34,127][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 44s
+[2025-10-24 02:48:26,170][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 23--------------
+[2025-10-24 02:48:26,170][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 12.923747
+[2025-10-24 02:48:26,170][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -22782.947654
+[2025-10-24 02:48:26,170][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.628323
+[2025-10-24 02:48:26,170][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.005025, Model Loss on Main Task: 2910.782516
+[2025-10-24 02:48:26,170][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 27421.470769
+[2025-10-24 02:48:26,170][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 52s
+[2025-10-24 03:05:11,395][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 24--------------
+[2025-10-24 03:05:11,395][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 17.910330
+[2025-10-24 03:05:11,395][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -30748.085615
+[2025-10-24 03:05:11,395][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.609687
+[2025-10-24 03:05:11,395][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.005025, Model Loss on Main Task: 4047.733525
+[2025-10-24 03:05:11,395][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 40572.340010
+[2025-10-24 03:05:11,395][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 45s
+[2025-10-24 03:21:57,839][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 25--------------
+[2025-10-24 03:21:57,839][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 27.197690
+[2025-10-24 03:21:57,839][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -41172.508500
+[2025-10-24 03:21:57,839][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.061033
+[2025-10-24 03:21:57,839][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.005025, Model Loss on Main Task: 3822.649520
+[2025-10-24 03:21:57,839][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 46488.278045
+[2025-10-24 03:21:57,839][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 46s
+[2025-10-24 03:38:46,828][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 26--------------
+[2025-10-24 03:38:46,828][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 35.072520
+[2025-10-24 03:38:46,828][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -55614.712513
+[2025-10-24 03:38:46,828][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.044447
+[2025-10-24 03:38:46,828][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.005025, Model Loss on Main Task: 8091.866222
+[2025-10-24 03:38:46,828][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 73215.006375
+[2025-10-24 03:38:46,828][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 49s
+[2025-10-24 03:55:35,209][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 27--------------
+[2025-10-24 03:55:35,209][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 51.422861
+[2025-10-24 03:55:35,209][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -71773.767991
+[2025-10-24 03:55:35,209][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.048687
+[2025-10-24 03:55:35,209][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.005025, Model Loss on Main Task: 10170.056054
+[2025-10-24 03:55:35,209][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 89271.733063
+[2025-10-24 03:55:35,209][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 48s
+[2025-10-24 04:12:19,778][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 28--------------
+[2025-10-24 04:12:19,778][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 63.955305
+[2025-10-24 04:12:19,778][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -102225.432687
+[2025-10-24 04:12:19,778][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.038937
+[2025-10-24 04:12:19,778][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.005025, Model Loss on Main Task: 14898.018686
+[2025-10-24 04:12:19,778][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 131738.843203
+[2025-10-24 04:12:19,778][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 45s
+[2025-10-24 04:29:02,855][Main_framework_lib1.py][line:179][INFO] -------------TinyImageNet FK Epoch: 29--------------
+[2025-10-24 04:29:02,855][Main_framework_lib1.py][line:180][INFO] Model Train Loss: 123.643964
+[2025-10-24 04:29:02,855][Main_framework_lib1.py][line:181][INFO] Model Trap Loss: -138218.843728
+[2025-10-24 04:29:02,855][Main_framework_lib1.py][line:182][INFO] Model Accuracy on No Target Train Dataset: 0.015967
+[2025-10-24 04:29:02,855][Main_framework_lib1.py][line:183][INFO] Model Accuracy on Main Task: 0.005025, Model Loss on Main Task: 21059.025303
+[2025-10-24 04:29:02,855][Main_framework_lib1.py][line:184][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 175409.121181
+[2025-10-24 04:29:02,855][Main_framework_lib1.py][line:185][INFO] Epoch complete in 16m 43s

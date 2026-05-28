@@ -1,0 +1,12 @@
+[2025-10-24 05:17:11,976][Main_framework_lib1.py][line:323][INFO] -------------TinyImageNet NK Epoch: 0--------------
+[2025-10-24 05:17:11,976][Main_framework_lib1.py][line:324][INFO] Model Train Loss: 0.102429
+[2025-10-24 05:17:11,976][Main_framework_lib1.py][line:325][INFO] Model Accuracy on Local Train Dataset: 0.977650
+[2025-10-24 05:17:11,976][Main_framework_lib1.py][line:326][INFO] Model Accuracy on Main Task: 0.997980, Model Loss on Main Task: 0.025079
+[2025-10-24 05:17:11,976][Main_framework_lib1.py][line:327][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 15.768553
+[2025-10-24 05:17:11,976][Main_framework_lib1.py][line:328][INFO] Epoch complete in 10m 41s
+[2025-10-24 05:27:55,685][Main_framework_lib1.py][line:323][INFO] -------------TinyImageNet NK Epoch: 1--------------
+[2025-10-24 05:27:55,685][Main_framework_lib1.py][line:324][INFO] Model Train Loss: 0.189891
+[2025-10-24 05:27:55,685][Main_framework_lib1.py][line:325][INFO] Model Accuracy on Local Train Dataset: 0.947883
+[2025-10-24 05:27:55,685][Main_framework_lib1.py][line:326][INFO] Model Accuracy on Main Task: 0.991256, Model Loss on Main Task: 0.053477
+[2025-10-24 05:27:55,685][Main_framework_lib1.py][line:327][INFO] Model Accuracy on Target Class: 0.000000, Model Loss on Target Class: 39.200345
+[2025-10-24 05:27:55,700][Main_framework_lib1.py][line:328][INFO] Epoch complete in 10m 44s
