@@ -7,8 +7,12 @@
 import csv
 import json
 import os
+from datetime import datetime
 from copy import deepcopy
 from typing import Dict, Optional, Sequence, Tuple
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
 
 import torch
 import torch.nn as nn
@@ -169,22 +173,167 @@ def save_metrics(metrics, csv_path: str, json_path: str) -> None:
         json.dump(metrics, handle, indent=2, ensure_ascii=False)
 
 
+def safe_filename_part(value) -> str:
+    text = str(value)
+    return "".join(char if char.isalnum() or char in ("-", "_") else "_" for char in text)
+
+
+def make_run_base_name(
+    dataset_name: str,
+    knowledge_level: str,
+    target_class: int,
+    agr_name: str,
+    target_metadata: Optional[Dict] = None,
+) -> str:
+    target_index = None
+    if target_metadata is not None:
+        target_index = target_metadata.get("target_dataset_index")
+    index_part = "idx_{}".format(target_index if target_index is not None else "unknown")
+    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S_%f")
+    base_name = "{}_{}_{}_{}_{}_{}".format(
+        dataset_name,
+        knowledge_level,
+        target_class,
+        agr_name,
+        safe_filename_part(index_part),
+        timestamp,
+    )
+    return make_unique_base_name(base_name)
+
+
+def make_unique_base_name(base_name: str) -> str:
+    output_templates = [
+        ("./comparison", "{}_metrics.csv"),
+        ("./comparison", "{}_metrics.json"),
+        ("./comparison", "{}_Target.png"),
+        ("./result", "{}_comparison.png"),
+        ("./result", "{}_OriginalStep3.png"),
+        ("./result", "{}_GINAS.png"),
+        ("./output", "{}_OriginalStep3_Original.png"),
+        ("./output", "{}_GINAS_00001.png"),
+        ("./log/S3", "{}_OriginalStep3_Inversion.log"),
+        ("./log/S3", "{}_GINAS_Inversion.log"),
+    ]
+    candidate = base_name
+    suffix = 1
+    while any(os.path.exists(os.path.join(folder, template.format(candidate))) for folder, template in output_templates):
+        candidate = "{}_run{:02d}".format(base_name, suffix)
+        suffix += 1
+    return candidate
+
+
+def tensor_to_pil_image(tensor: torch.Tensor) -> Image.Image:
+    image = tensor.detach().cpu()
+    if image.dim() == 4:
+        image = image[0]
+    image = image.clamp(0.0, 1.0)
+    if image.shape[0] == 1:
+        array = (image.squeeze(0).numpy() * 255.0).round().astype(np.uint8)
+        return Image.fromarray(array, mode="L").convert("RGB")
+    array = (image[:3].permute(1, 2, 0).numpy() * 255.0).round().astype(np.uint8)
+    return Image.fromarray(array).convert("RGB")
+
+
+def load_font(size: int) -> ImageFont.ImageFont:
+    font_candidates = [
+        "arial.ttf",
+        "DejaVuSans.ttf",
+        "C:/Windows/Fonts/arial.ttf",
+        "C:/Windows/Fonts/calibri.ttf",
+    ]
+    for font_path in font_candidates:
+        try:
+            return ImageFont.truetype(font_path, size=size)
+        except OSError:
+            continue
+    return ImageFont.load_default()
+
+
+def text_size(draw: ImageDraw.ImageDraw, text: str, font: ImageFont.ImageFont) -> Tuple[int, int]:
+    if hasattr(draw, "textbbox"):
+        bbox = draw.textbbox((0, 0), text, font=font)
+        return bbox[2] - bbox[0], bbox[3] - bbox[1]
+    return draw.textsize(text, font=font)
+
+
+def draw_centered_multiline(
+    draw: ImageDraw.ImageDraw,
+    box: Tuple[int, int, int, int],
+    text: str,
+    font: ImageFont.ImageFont,
+    fill: Tuple[int, int, int],
+) -> None:
+    x0, y0, x1, y1 = box
+    lines = str(text).splitlines()
+    line_gap = 4
+    sizes = [text_size(draw, line, font) for line in lines]
+    total_height = sum(height for _, height in sizes) + line_gap * max(0, len(lines) - 1)
+    y = y0 + max(0, (y1 - y0 - total_height) // 2)
+    for line, (width, height) in zip(lines, sizes):
+        x = x0 + max(0, (x1 - x0 - width) // 2)
+        draw.text((x, y), line, font=font, fill=fill)
+        y += height + line_gap
+
+
 def save_comparison_image(
     original_image: torch.Tensor,
     original_inversion: torch.Tensor,
     ginas_inversion: torch.Tensor,
     save_path: str,
+    target_index: Optional[int] = None,
+    target_label: Optional[int] = None,
 ) -> None:
     os.makedirs(os.path.dirname(save_path), exist_ok=True)
-    images = torch.cat(
-        [
-            original_image.detach().cpu(),
-            original_inversion.detach().cpu(),
-            ginas_inversion.detach().cpu(),
-        ],
-        dim=0,
+    cell_size = 160
+    label_height = 54
+    title_height = 34
+    margin = 16
+    gap = 14
+    image_resample = Image.Resampling.NEAREST if hasattr(Image, "Resampling") else Image.NEAREST
+
+    images = [
+        tensor_to_pil_image(original_image).resize((cell_size, cell_size), image_resample),
+        tensor_to_pil_image(original_inversion).resize((cell_size, cell_size), image_resample),
+        tensor_to_pil_image(ginas_inversion).resize((cell_size, cell_size), image_resample),
+    ]
+    index_text = target_index if target_index is not None else "unknown"
+    label_text = target_label if target_label is not None else "unknown"
+    labels = [
+        "Original\nidx={} label={}".format(index_text, label_text),
+        "OriginalStep3",
+        "GINAS",
+    ]
+
+    width = margin * 2 + cell_size * 3 + gap * 2
+    height = margin * 2 + title_height + label_height + cell_size
+    canvas = Image.new("RGB", (width, height), color=(255, 255, 255))
+    draw = ImageDraw.Draw(canvas)
+    title_font = load_font(16)
+    label_font = load_font(15)
+    draw_centered_multiline(
+        draw,
+        (margin, margin, width - margin, margin + title_height),
+        "Main-Compare-Inversion  target_idx={}".format(index_text),
+        title_font,
+        (20, 20, 20),
     )
-    vutils.save_image(images, save_path, normalize=False, scale_each=True, nrow=3)
+
+    y_label = margin + title_height
+    y_image = y_label + label_height
+    for col, (image, label) in enumerate(zip(images, labels)):
+        x = margin + col * (cell_size + gap)
+        draw.rectangle((x, y_label, x + cell_size, y_label + label_height), fill=(244, 246, 248))
+        draw_centered_multiline(
+            draw,
+            (x + 4, y_label + 4, x + cell_size - 4, y_label + label_height - 4),
+            label,
+            label_font,
+            (20, 20, 20),
+        )
+        canvas.paste(image, (x, y_image))
+        draw.rectangle((x, y_image, x + cell_size - 1, y_image + cell_size - 1), outline=(170, 170, 170), width=1)
+
+    canvas.save(save_path)
 
 
 def compare_original_and_ginas(
@@ -197,6 +346,7 @@ def compare_original_and_ginas(
     ginas_config: Optional[Dict] = None,
     output_size: int = 1,
     ifprint: bool = True,
+    target_metadata: Optional[Dict] = None,
 ):
     original_config = original_config or {}
     ginas_config = ginas_config or {}
@@ -211,13 +361,19 @@ def compare_original_and_ginas(
     image_shape = IMAGE_SHAPE_DICT[dataset_name][1:]
     original_image = x[0:output_size].detach().clone().to(device)
 
-    base_name = "{}_{}_{}_{}".format(dataset_name, knowledge_level, target_class, agr_name)
+    base_name = make_run_base_name(dataset_name, knowledge_level, target_class, agr_name, target_metadata)
     original_save_name = "{}_OriginalStep3".format(base_name)
     ginas_save_name = "{}_GINAS".format(base_name)
+    target_index = None
+    target_label = None
+    if target_metadata is not None:
+        target_index = target_metadata.get("target_dataset_index")
+        target_label = target_metadata.get("target_label")
+    target_png_path = "./comparison/{}_Target.png".format(base_name)
 
     vutils.save_image(
         original_image.reshape(output_size, *image_shape),
-        "./comparison/{}_Target.png".format(base_name),
+        target_png_path,
         normalize=False,
         scale_each=True,
         nrow=output_size,
@@ -256,6 +412,14 @@ def compare_original_and_ginas(
         ifprint=ifprint,
     )
     original_final = original_final.detach().clone().to(device)
+    original_result_path = "./result/{}.png".format(original_save_name)
+    vutils.save_image(
+        original_final.reshape(output_size, *image_shape),
+        original_result_path,
+        normalize=False,
+        scale_each=True,
+        nrow=max(1, min(4, output_size)),
+    )
 
     ginas_model = make_model(dataset_name, previous_global_model_state_dict)
     _, ginas_final, ginas_info = ginas_gradient_inversion_attack(
@@ -273,6 +437,7 @@ def compare_original_and_ginas(
         ifprint=ifprint,
     )
     ginas_final = ginas_final.detach().clone().to(device)
+    ginas_result_path = "./result/{}.png".format(ginas_save_name)
 
     eval_model = make_model(dataset_name, previous_global_model_state_dict)
     metrics = [
@@ -296,17 +461,41 @@ def compare_original_and_ginas(
 
     csv_path = "./comparison/{}_metrics.csv".format(base_name)
     json_path = "./comparison/{}_metrics.json".format(base_name)
-    png_path = "./comparison/{}_comparison.png".format(base_name)
+    png_path = "./result/{}_comparison.png".format(base_name)
     save_metrics(metrics, csv_path, json_path)
-    save_comparison_image(original_image, original_final, ginas_final, png_path)
+    if target_metadata is not None:
+        with open(json_path, "w", encoding="utf-8") as handle:
+            json.dump(
+                {
+                    "run_name": base_name,
+                    "target_metadata": target_metadata,
+                    "metrics": metrics,
+                },
+                handle,
+                indent=2,
+                ensure_ascii=False,
+            )
+    save_comparison_image(
+        original_image,
+        original_final,
+        ginas_final,
+        png_path,
+        target_index=target_index,
+        target_label=target_label,
+    )
 
     summary = {
+        "run_name": base_name,
+        "target_metadata": target_metadata,
         "metrics": metrics,
         "ginas_search": ginas_info.get("search", {}),
         "files": {
+            "target_png": target_png_path,
             "metrics_csv": csv_path,
             "metrics_json": json_path,
             "comparison_png": png_path,
+            "original_step3_png": original_result_path,
+            "ginas_png": ginas_result_path,
         },
     }
 
@@ -348,7 +537,12 @@ def run_default_cifar100_mkrum_comparison():
         fl_setting,
         agr_attack_setting_dict,
         sp,
+        return_metadata=True,
     )
+    target_metadata = None
+    if len(gradient_tuple) == 5:
+        target_metadata = gradient_tuple[-1]
+        gradient_tuple = gradient_tuple[:-1]
 
     original_config = {
         "epoch_num": 20000,
@@ -378,6 +572,7 @@ def run_default_cifar100_mkrum_comparison():
         ginas_config=ginas_config,
         output_size=1,
         ifprint=True,
+        target_metadata=target_metadata,
     )
 
 

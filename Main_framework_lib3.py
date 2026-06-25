@@ -314,12 +314,19 @@ def gardient_inversion_attack(model,gradient,target_class,original_input,save_na
                               scale_coeff = 0.1,
                               lr=0.1,
                               save_path="./result/",
+                              output_path="./output/",
                               only_last=True,
                               ifprint=False):
 
-    vutils.save_image(original_input,'./output/'+save_name+'_Original.png',
+    os.makedirs(output_path, exist_ok=True)
+    os.makedirs(save_path, exist_ok=True)
+    vutils.save_image(original_input, os.path.join(output_path, save_name + '_Original.png'),
                       normalize=False, 
                       scale_each=True, 
+                      nrow=int(4))
+    vutils.save_image(original_input, os.path.join(save_path, save_name + '_Original.png'),
+                      normalize=False,
+                      scale_each=True,
                       nrow=int(4))
     
     criterion = nn.CrossEntropyLoss()
@@ -378,7 +385,8 @@ def gardient_inversion_attack(model,gradient,target_class,original_input,save_na
 
             optimizer.step()
             
-            if (t+1) % 100 == 0:
+            should_save_progress = (t + 1) % 100 == 0 or t == epoch_num - 1
+            if should_save_progress:
                 if ifprint:
                     print("------------------Current Iter %d----------------" % t)
                     print("Grad Loss: %.4f" % loss_grad)
@@ -413,9 +421,14 @@ def gardient_inversion_attack(model,gradient,target_class,original_input,save_na
                 if not only_last:
                     history.append(dummy_data.cpu())
          
-                vutils.save_image(dummy_data.reshape([*shape]),'./output/'+save_name+'_{}.png'.format(t),
+                snapshot = dummy_data.reshape([*shape])
+                vutils.save_image(snapshot, os.path.join(output_path, save_name + '_{}.png'.format(t)),
                                       normalize=False, 
                                       scale_each=True, 
+                                      nrow=int(4))
+                vutils.save_image(snapshot, os.path.join(save_path, save_name + '_{}.png'.format(t)),
+                                      normalize=False,
+                                      scale_each=True,
                                       nrow=int(4))
           
         if only_last:
@@ -553,7 +566,7 @@ def get_agr(agr_name,server,dataset_name,test_dataset_dict,agr_logger,ifprint=Fa
         return agr_method_dict[agr_name](agr_logger,ifprint=False)
     
     
-def gradient_simulate(dataset_name,dataset_info,target_class,knowledge_level,agr_name,fl_setting,agr_attack_setting_dict,sp=False,model_dataset=None):
+def gradient_simulate(dataset_name,dataset_info,target_class,knowledge_level,agr_name,fl_setting,agr_attack_setting_dict,sp=False,model_dataset=None,return_clean=False,fixed_target_images=None,return_metadata=False):
     #Config
     batch_size = fl_setting["batch_size"]
     client_num = fl_setting["client_num"]
@@ -608,8 +621,17 @@ def gradient_simulate(dataset_name,dataset_info,target_class,knowledge_level,agr
         client.load_model(model_path)
 
     
-    targetGenerator = TargetBatchGenerator(data_dict[dataset_name],target_class,batch_size)
-    target_train_loaders = [targetGenerator for _ in range(with_target_benign_num)]
+    target_train_loaders = []
+    for _ in range(with_target_benign_num):
+        target_generator = TargetBatchGenerator(
+            data_dict[dataset_name],
+            target_class,
+            batch_size,
+            target_fixed=fixed_target_images is not None,
+        )
+        if fixed_target_images is not None:
+            target_generator.fixed_target(fixed_target_images)
+        target_train_loaders.append(target_generator)
     no_target_datasets = sampling_no_target_class_datasets(data_dict[dataset_name], without_target_mal_num+without_target_benign_num, target_class, dcopy=False)
     
     train_loaders = [target_loader for target_loader in target_train_loaders]
@@ -627,16 +649,17 @@ def gradient_simulate(dataset_name,dataset_info,target_class,knowledge_level,agr
     agr_condition = agr_condition_dict[agr_name]
     if sp:
         agr_condition = sp_agr_condition
+    target_metadata = None
     
     
     for e in range(100):
         input = [next(loader) for loader in train_loaders]
-        gradient_list, inference_gradient, previous_global_model_state_dict = fedSGD_batch_gradient_inference_under_AGR(server, clients, input, return_candidx=False)
+        clean_gradient_list, clean_inference_gradient, clean_previous_global_model_state_dict = fedSGD_batch_gradient_inference_under_AGR(server, clients, input, return_candidx=False)
         gradient_list, inference_gradient, previous_global_model_state_dict, candidate_indices = fedSGD_replacement_batch_gradient_inference_under_AGR(server, 
                                                                                                                                         clients, 
                                                                                                                                         input, 
                                                                                                                                         replacement_state_dict,
-                                                                                                                                        inference_gradient,
+                                                                                                                                        clean_inference_gradient,
                                                                                                                                         agr_logger, 
                                                                                                                                         coeff=[1,0,0,0], 
                                                                                                                                         poi_index=poi_index, 
@@ -650,6 +673,28 @@ def gradient_simulate(dataset_name,dataset_info,target_class,knowledge_level,agr
         flag,target_img_batch,target_batch_index = agr_condition(candidate_indices,input,with_target_benign_num)
         if flag:
             print("Hit, end in %d" % e)
+            target_client_indices = None
+            if hasattr(train_loaders[target_batch_index], "last_indices"):
+                target_client_indices = train_loaders[target_batch_index].last_indices
+            target_dataset_index = None
+            if target_client_indices is not None and len(target_client_indices) > 0:
+                target_dataset_index = int(target_client_indices[0])
+            target_label = None
+            if target_img_batch is not None and len(target_img_batch) > 1:
+                batch_labels = target_img_batch[1]
+                if torch.is_tensor(batch_labels):
+                    target_label = int(batch_labels[0].detach().cpu().item())
+                else:
+                    target_label = int(batch_labels[0])
+            target_metadata = {
+                "target_client_index": int(target_batch_index),
+                "target_batch_position": 0,
+                "target_dataset_index": target_dataset_index,
+                "target_label": target_label,
+                "target_client_batch_indices": [int(i) for i in target_client_indices] if target_client_indices is not None else None,
+                "hit_round": int(e),
+                "candidate_indices": [int(i) for i in candidate_indices],
+            }
             
             model = model_generator_dict[dataset_name]()
             model.load_state_dict(previous_global_model_state_dict)
@@ -663,7 +708,20 @@ def gradient_simulate(dataset_name,dataset_info,target_class,knowledge_level,agr
             print(len(candidate_input))
             batch_target_loss, batch_other_loss, batch_total_loss, batch_loss_gap = cal_loss_gap_based_on_batch(candidate_input, model, target_batch_index=[select_index], target_index=[0], ifprint=True)
             break
-            
+
+    if return_clean:
+        clean_gradient_info = {
+            "clean_gradient_list": clean_gradient_list,
+            "clean_inference_gradient": clean_inference_gradient,
+            "clean_previous_global_model_state_dict": clean_previous_global_model_state_dict,
+        }
+        if return_metadata:
+            return target_img_batch,gradient_list,inference_gradient, previous_global_model_state_dict, clean_gradient_info, target_metadata
+        return target_img_batch,gradient_list,inference_gradient, previous_global_model_state_dict, clean_gradient_info
+
+    if return_metadata:
+        return target_img_batch,gradient_list,inference_gradient, previous_global_model_state_dict, target_metadata
+
     return target_img_batch,gradient_list,inference_gradient, previous_global_model_state_dict
 
 

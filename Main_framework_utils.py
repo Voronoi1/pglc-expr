@@ -74,6 +74,7 @@ class TargetBatchGenerator:
             labels != target_class).reshape(1, -1)[0]
 
         self.target_fixed = target_fixed
+        self.last_indices = None
 
     def fixed_target(self, fixed_target_images):
         self.fixed_target_images = fixed_target_images
@@ -92,6 +93,7 @@ class TargetBatchGenerator:
 
     def generate_target_batch_data(self):
         index = self.choose_target_batch_data()
+        self.last_indices = index
         images = []
         labels = []
 
@@ -107,6 +109,7 @@ class TargetBatchGenerator:
 
     def generate_fixed_target_batch_data(self):
         index = self.choose_target_batch_data()
+        self.last_indices = index
 
         images = []
         labels = []

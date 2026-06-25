@@ -389,6 +389,7 @@ class GINASInverter:
             target_gradient=target_gradient,
             save_name=save_name,
             output_dir=output_dir,
+            result_dir=result_dir,
             logger=logger,
             show_progress=show_progress,
         )
@@ -520,6 +521,7 @@ class GINASInverter:
         target_gradient: Sequence[torch.Tensor],
         save_name: str,
         output_dir: str,
+        result_dir: str,
         logger,
         show_progress: bool,
     ) -> Tuple[List[torch.Tensor], torch.Tensor, Dict[str, List[float]]]:
@@ -579,6 +581,13 @@ class GINASInverter:
                 vutils.save_image(
                     snapshot,
                     os.path.join(output_dir, "{}_{:05d}.png".format(output_prefix, step + 1)),
+                    normalize=False,
+                    scale_each=True,
+                    nrow=max(1, min(4, snapshot.shape[0])),
+                )
+                vutils.save_image(
+                    snapshot,
+                    os.path.join(result_dir, "{}_{:05d}.png".format(output_prefix, step + 1)),
                     normalize=False,
                     scale_each=True,
                     nrow=max(1, min(4, snapshot.shape[0])),
